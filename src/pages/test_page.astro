@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import Greeting from '../components/Greeting.astro';
+
+const items = ['one', 'two', 'three'];
+---
+<Base title="Test page">
+  <h1>Test page</h1>
+  <Greeting name="test_page" />
+  <ul>
+    {items.map((item) => <li>{item}</li>)}
+  </ul>
+</Base>
